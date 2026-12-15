@@ -1,5 +1,5 @@
 <template>
-  <h1>โปรแกรมคำนวน BMI V1.5</h1>
+  <h1>โปรแกรมคำนวน BMI V1.57</h1>
   กรุณาป้อนน้ำหนัก : 
   <input type="text" v-model="weight"> <br>
   กรุณาป้อนส่วนสูง :
